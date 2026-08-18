@@ -27,6 +27,7 @@
 - Blogs： [majo-elaina.top](https://majo-elaina.top)  
 - QQ：1679476741  
 - WeChat：YunYue-Sama
+- Email：1679476741@qq.com
 ---
 
 ## ✨ 个性签名
