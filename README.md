@@ -24,7 +24,7 @@
 ---
 
 ## 🌐 联系方式
-- Blogs： [majo-elaina.top](https://majo-elaina.top)  
+- Blogs： https://yunyuesama.cn/
 - QQ：1679476741  
 - WeChat：YunYue-Sama
 - Email：1679476741@qq.com
