@@ -11,7 +11,7 @@
 ---
 
 ## 🌐 联系方式
-- Blogs： https://yunyuesama.cn/
+- Blogs： https://yunyuesama.cn
 - QQ：1679476741  
 - WeChat：YunYue-Sama
 - Email：1679476741@qq.com
